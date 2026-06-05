@@ -1,0 +1,21 @@
+﻿id,persons,dates,locations,ipc_sections,original_text,prediction,label
+1,Neha Sharma,"July 5, 2023",Chennai,IPC Section 506,"On July 5, 2023, NehaSharma filed a complaint against Raj Kumar in Chennai under IPC Section 506.",1,Minor
+3,,"August 15, 2023",Coimbatore,IPC Section 441,"Complaint by Sneha on August 15, 2023, regarding property trespass in Coimbatore. IPC Section 441 and 506 involved.",1,Minor
+5,Karthich,,Tindivanam,,"In Tindivanam market,the person named Karthich hit the Ganesh's car and he behaved rude and used harsh words in Ganesh.",1,Minor
+6,,"January 18, 2025","m, Thiruvallur",IPC Section 378,"On January 18, 2025, Arunachaam reported theft by Sadeep in Thiruvallur under IPC Section 378.",1,Minor
+7,,"August 3, 2023",Kanchepuram,IPC Section 506,"Priya  lodged a cyberbullying complaint against unknown individuals on August 3, 2023, in Kanchepuram under IPC Section 506.",1,Minor
+10,Shankar Rao,"April 14, 2025",Mylapore,IPC Section 504,"Mohanlal lodged a complaint under IPC Section 504 against Shankar Rao in Mylapore on April 14, 2025, for intentional insult.",1,Minor
+11,Kiran Patel,"March 3, 2025",Ahmedabad,IPC Section 354,"On March 3, 2025, Kiran Patel reported stalking by Neeraj Desai in Ahmedabad under IPC Section 354D.",1,Minor
+12,,"July 1, 2025",Nalliyur,IPC Section 509,"Nidhiya submitted a complaint against her employer in Nalliyur on July 1, 2025, under IPC Section 509 for sexual harassment.",1,Minor
+13,Raghav Joshi,"February 16, 2025",Erode,IPC Section 420,"On February 16, 2025, Raghav Joshi filed a cheating case in Erode against Ashok Kulkarni under IPC Section 420.",1,Minor
+14,Anita Kumari,"June 25, 2025",Palani,IPC Section 290,"Anita Kumari registered a complaint against street vendors for causing public nuisance in Palani on June 25, 2025, under IPC Section 290.",1,Minor
+15,,"June 27, 2025",Chennai,IPC Section 506,"On June 27, 2025, Harish Singh lodged a complaint in Chennai against neighbors for criminal intimidation under IPC Section 506.",1,Minor
+16,,"May 19, 2025",puri,IPC Section 498,"Sunita  reported domestic violence in Dharmapuri against her spouse under IPC Section 498A on May 19, 2025.",1,Minor
+17,,"January 5, 2025",Erode,IPC Section 295,"On January 5, 2025, Avinash  registered a complaint in Erode against local miscreants under IPC Section 295 for religious insult.",1,Minor
+18,"Rahul Krishna, Sneha Reddy","June 20, 2025","V, illupuram",IPC Section 354,"Sneha Reddy filed a FIR in Villupuram on June 20, 2025, against Rahul Krishna under IPC Section 354 for molestation.",1,Minor
+20,Meera Sharma,"May 8, 2025",Madurai,IPC Section 457,"Meera Sharma reported a burglary at her residence in Madurai on May 8, 2025, under IPC Section 457.",1,Minor
+21,Rohit Verma,"April 29, 2025",Madurai,IPC Section 279,"On April 29, 2025, Rohit Verma lodged a complaint against street racers under IPC Section 279 in Madurai.",1,Minor
+22,Preeti Mishra,"March 17, 2025",,IPC Section 420,"Preeti Mishra filed a case in Trichy against fake loan agents under IPC Section 420 on March 17, 2025.",1,Minor
+23,Sameer Khan,"December 30, 2024",Trichy,IPC Section 141,"On December 30, 2024, Sameer Khan lodged a complaint in Trichy for unlawful assembly under IPC Section 141.",1,Minor
+24,,"June 2, 2025",Chennai,IPC Section 264,"Rani Das submitted a FIR in Chennai against local shopkeepers on June 2, 2025, for overcharging under IPC Section 264.",1,Minor
+25,Arvind Iyer,"April 6, 2025",Trichy,IPC Section 323,"On April 6, 2025, Arvind Iyer filed a complaint in Trichy against a teacher for corporal punishment under IPC Section 323.",1,Minor

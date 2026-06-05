@@ -1,0 +1,21 @@
+fir_id,IPC_279,IPC_504,IPC_506,IPC_427,escalation_confirmed,outcome
+1,1,1,0,0,1,Warning issued
+2,1,0,1,0,1,Community service
+3,1,0,0,1,0,₹1000 fine
+4,0,1,1,0,1,Counseling advised
+5,0,0,1,0,0,No action taken
+6,1,1,0,1,1,₹1200 fine
+7,0,1,1,1,1,Community service
+8,1,1,1,0,1,Warning issued
+9,0,0,0,1,0,₹1500 fine
+10,1,0,1,1,1,Community service
+11,0,1,0,0,0,Warning issued
+12,1,1,1,1,1,Community service
+13,0,1,0,1,1,₹2000 fine
+14,0,0,1,0,1,Counseling advised
+15,1,1,0,0,1,Warning issued
+16,1,0,0,1,0,₹1000 fine
+17,0,0,0,1,0,No action taken
+18,0,1,0,0,1,Counseling advised
+19,1,0,0,0,0,₹500 fine
+20,1,1,1,1,1,Community service

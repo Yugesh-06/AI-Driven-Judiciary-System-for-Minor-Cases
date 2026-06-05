@@ -1,0 +1,3 @@
+filename,validation_status,missing_fields,contradictions
+fir1.txt,❌ Issues Found,Missing field: date,None
+fir2.txt,❌ Issues Found,"Missing field: date, Missing field: accused, Missing field: complainant",None

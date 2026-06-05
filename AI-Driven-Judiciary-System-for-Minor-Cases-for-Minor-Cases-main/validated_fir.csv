@@ -1,0 +1,4 @@
+﻿fir_id,validation_status,missing_fields,contradictions
+5,✅ Pass,"date, accused, complainant",None
+10,✅ Pass,None,None
+10,✅ Pass,None,None
